@@ -36,7 +36,7 @@ java.lang.Integer >>> ls
 
 `ls` will list all the methods with their arguments at the command line prompt. You can call any method listed with apporiate argument.
 
-##5. Calling a method on a java object
+##5. Call a method on a java object
 To call a method with no argument, simply type the method's name followed by a space.
 For example, if we were to call this Integer's `toString` method, we simply type
 
@@ -59,7 +59,7 @@ new Integer("12").toString();
 ```
 ---
 
-##6. Capturing the return variables
+##6. Capture the return variables
 JavaShell keeps a global hashtable of all references it creates. You can store a variable (`bind`) by its name, retrieve a variable by its name (`unbind`), and show what is in the bindings (`showbind`).
 
 Try typing the `showbind` command.
