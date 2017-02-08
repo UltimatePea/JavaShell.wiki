@@ -20,25 +20,25 @@ There should be a welcoming message.
 Objects are the building blocks of this shell script. Before execute any method, make sure 
 that there is at least one working instance.
 
-We are going to play around Integer class first.
+We are going to play around `Integer` class first.
 ```
 >>> load java.lang.Integer 12
 ```
 
-JavaShell will attempt to construct an Integer object with the constructor that takes String 12 as argument. You should see a message that says the construction is successful.
+JavaShell will attempt to construct an `Integer` object with the constructor that takes `String 12` as argument. You should see a message that says the construction is successful.
 Also notice that the command prompt changes the current operating instance's class name.
 
 ##4. See what actions are available
-Type ls followed by a space at the prompt.
+Type `ls` followed by a space at the prompt.
 ```
 java.lang.Integer >>> ls
 ```
 
-ls will list all the methods with their arguments at the command line prompt. You can call any method listed with apporiate argument.
+`ls` will list all the methods with their arguments at the command line prompt. You can call any method listed with apporiate argument.
 
 ##5. Calling a method on a java object
 To call a method with no argument, simply type the method's name followed by a space.
-For example, if we were to call this Integer's toString method, we simply type
+For example, if we were to call this Integer's `toString` method, we simply type
 
 ```
 java.lang.Integer >>> toString
@@ -60,38 +60,38 @@ new Integer("12").toString();
 ---
 
 ##6. Capturing the return variables
-JavaShell keeps a global hashtable of all references it creates. You can store a variable (bind) by its name, retrieve a variable by its name (unbind), and show what is in the bindings (showbind).
+JavaShell keeps a global hashtable of all references it creates. You can store a variable (`bind`) by its name, retrieve a variable by its name (`unbind`), and show what is in the bindings (`showbind`).
 
-Try typing the showbind command.
+Try typing the `showbind` command.
 
 ```
 java.lang.Integer >>> showbind
 ```
 
-You should see the rtObj bindings, which captures the return value of previous executed method. (toString() returns a string of the currently operation instance, which is 12).
+You should see the `rtObj` bindings, which captures the return value of previous executed method. (`toString()` returns a string of the currently operation instance, which is 12).
 
-Now let's try the sum method in the Integer class, which sums two integers.
+Now let's try the `sum` method in the Integer class, which sums two integers.
 
 ```
 java.lang.Integer >>> sum 3 5
 ```
 
-You should see the return value is 8. Type showbind again will show that the rtObj has changed.
+You should see the return value is 8. Type `showbind` again will show that the `rtObj` has changed.
 ```
 java.lang.Integer >>> showbind
 ```
 
 ##7. Use the bindings as arguments
 
-Bindings can be directly used as arguments, when a name is used in place of an argument, JavaShell will look for the bindings before it tries to construct the argument.
+Bindings can be directly used as arguments, when a name is used in place of an argument, JavaShell will look for the bindings before it tries to construct the argument using a contructor.
 
-For example, if we want to use rtObj as a argument in our subsequent method call, we can directly use rtObj in place of the argument.
+For example, if we want to use `rtObj` as a argument in our subsequent method call, we can directly use `rtObj` in place of the argument.
 
 ```
 java.lang.Integer >>> sum rtObj 6
 ```
 
-The above command will sum 8 which is the rtObj in the bindings, with 6 to get 14.
+The above command will sum 8 which is the `rtObj` in the bindings, with 6 to get 14.
 
 
 ```
