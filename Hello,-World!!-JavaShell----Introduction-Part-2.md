@@ -100,6 +100,6 @@ println str
 
 Execute the file with following command.
 ```
-$java JavaShell MyFirstJavaShellScript.jss
+$ java JavaShell MyFirstJavaShellScript.jss
 ```
 Hopefully you will see the beautiful `Hello,_World!!!` output.
