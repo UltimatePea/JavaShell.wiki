@@ -86,7 +86,7 @@ We can see that the `Hello,_World` is actually printed, among all the messy info
 
 ##5. Clean it up
 
-Hit `Ctrl-D` to exit a shell. Create a file under the current directory name `MyFirstJavaShellScript.jss`, and type in the following command.
+Hit `Ctrl-D` to exit the shell. Create a file under the current directory name `MyFirstJavaShellScript.jss`, and type in the following command.
 
 `File : MyFirstJavaShellScript.jss`
 ```
