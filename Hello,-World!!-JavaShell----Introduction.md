@@ -111,7 +111,7 @@ java.lang.Integer >>> showbind
 `bind twelve` will bind currently operating Instance -- 12, not the `rtObj`, which is already a binding, to a name "twelve".
 You can see that the bindings table contains one more entry, namely `twelve : 12`.
 
-####Notice that the rtObj does not change, this is true. Only method calls on instance changes the rtObj. `load` `ls` `bind` `unbind` `showbind` are the only shell actions that do not change the rtObj. These actions also don't show up in the `ls` commands list. 
+####Notice that the rtObj does not change, this is true. Only method calls on instance changes the `rtObj`. `load` `ls` `bind` `unbind` `showbind` are the only shell actions that do not change the `rtObj`. These actions also don't show up in the `ls` commands list. 
 
 ##9. Get the object in the bindings
 
